@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'fontMagic';
+  src: url('./assets/Montserrat-VariableFont_wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-weight: 600;
+}
+
+body {
+    margin: 0;
+    font-family: 'fontMagic';
+}
+
+.container{
+    min-height: 200vh;
+    min-width: 100vw;
+    padding: 0;
+    margin: 0;
+    background-image: url('./assets/homepage\ nelogat\ Desktop.png');
+    background-size: 100vw;
+}

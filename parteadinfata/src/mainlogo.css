@@ -1,0 +1,37 @@
+@font-face {
+  font-family: 'fingerPaint';
+  src: url('./assets/Finger_Paint/FingerPaint-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.container-logo-titlu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url('./assets/Group.png');
+    background-size: 95vw;
+    margin: 2.5vw;
+    width: 95vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.logoalbastru{
+    color: #2B4ED6;
+    height: 25vh;
+    width: 25vw;
+    background-image: url('./assets/logo.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.textvlog{
+    color: black;
+    font-size: 12vh;
+    font-family: 'fingerPaint';
+}
